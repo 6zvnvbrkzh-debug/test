@@ -9,6 +9,7 @@ import { CartProvider } from "@/contexts/CartContext";
 import { AuthProvider } from "@/contexts/AuthContext";
 import { AdminGuard } from "@/components/admin/AdminGuard";
 import { CookieBanner } from "@/components/CookieBanner";
+import { YearEndClosureNotice } from "@/components/YearEndClosureNotice";
 
 import Index from "./pages/Index";
 
@@ -56,6 +57,7 @@ const App = () => (
         <AuthProvider>
           <CartProvider>
             <ScrollToTop />
+            <YearEndClosureNotice />
             <Suspense fallback={null}>
               <CartDrawer />
               <CookieBanner />
